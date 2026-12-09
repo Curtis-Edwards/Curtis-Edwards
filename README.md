@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm a 2nd year Computer Science student at Carleton University in the Artificial Intelligence and Machine Learning stream.
+I'm a 3nd year Computer Science student at Carleton University in the Artificial Intelligence and Machine Learning stream.
 
 Currently interested in:
 - Machine learning and AI
